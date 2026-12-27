@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "title": "Учебник по органической химии",
+    "category": "books",
+    "categoryLabel": "Книги",
+    "type": "pdf",
+    "description": "320 стр., более 400 формул, предметный указатель и библиография по ГОСТ.",
+    "cover": "images/placeholder-book.jpg",
+    "pdf": "pdfs/sample-book.pdf",
+    "meta": ["Формат 70×100/16", "PDF/A-1b", "320 стр."]
+  },
+  {
+    "id": 2,
+    "title": "Векторизация схем из ChemDraw",
+    "category": "diagrams",
+    "categoryLabel": "Схемы и графика",
+    "type": "compare",
+    "description": "Перевод растровых исходников в чистый вектор, выравнивание толщин линий и приведение шрифтов к единому стилю издания.",
+    "cover": "images/placeholder-scheme-after.jpg",
+    "before": "images/placeholder-scheme-before.jpg",
+    "after": "images/placeholder-scheme-after.jpg",
+    "meta": ["Illustrator", "Соблюдение масштабов", "CMYK / Grayscale"]
+  },
+  {
+    "id": 3,
+    "title": "Научный журнал «Вестник механики»",
+    "category": "journals",
+    "categoryLabel": "Журналы",
+    "type": "pdf",
+    "description": "Двухколоночная верстка периодического номера: сложные уравнения, многоуровневые таблицы, колонтитулы и аннотации.",
+    "cover": "images/placeholder-journal.jpg",
+    "pdf": "pdfs/sample-journal.pdf",
+    "meta": ["Формат 60×84/8", "PDF/X-4", "112 стр."]
+  },
+  {
+    "id": 4,
+    "title": "Обложка монографии «Квантовая оптика»",
+    "category": "covers",
+    "categoryLabel": "Обложки",
+    "type": "image",
+    "description": "Строгий серийный дизайн обложки академического издания с авторской векторной графикой и подготовкой к печати с учетом корешка.",
+    "cover": "images/placeholder-cover.jpg",
+    "image": "images/placeholder-cover.jpg",
+    "meta": ["Твердый переплет 7БЦ", "Pantone + K", "InDesign"]
+  },
+  {
+    "id": 5,
+    "title": "Сборник задач по математическому анализу",
+    "category": "books",
+    "categoryLabel": "Книги",
+    "type": "pdf",
+    "description": "Поточная сборка с автоматизацией стилей через GREP и скрипты ExtendScript, более 650 формул MathType и ответы в конце издания.",
+    "cover": "images/placeholder-manual.jpg",
+    "pdf": "pdfs/sample-manual.pdf",
+    "meta": ["Формат 60×90/16", "MathType + GREP", "208 стр."]
+  }
+]

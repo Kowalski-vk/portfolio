@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0F1D30" id="theme-color-meta">
+  <title>Grid &amp; Formula — Верстка научной, учебной и технической литературы</title>
+  <meta name="description" content="Портфолио верстальщика научной, учебной и технической литературы: книги, периодические журналы, обложки, векторизация и очистка сложных схем.">
+
+  <!-- Deep Navy по умолчанию; если выбрана светлая тема — применяем её до отрисовки -->
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem('grid-formula-theme') === 'light') {
+          document.documentElement.removeAttribute('data-theme');
+          var meta = document.getElementById('theme-color-meta');
+          if (meta) meta.setAttribute('content', '#F3F0E8');
+        }
+      } catch (_) {}
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Grid & Formula — наверх">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="1.5" y="1.5" width="7" height="7" stroke="currentColor" stroke-width="1.5"/>
+            <rect x="11.5" y="1.5" width="7" height="7" stroke="currentColor" stroke-width="1.5"/>
+            <rect x="1.5" y="11.5" width="7" height="7" fill="currentColor"/>
+            <line x1="11.5" y1="15" x2="18.5" y2="15" stroke="currentColor" stroke-width="1.5"/>
+            <line x1="15" y1="11.5" x2="15" y2="18.5" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+        </span>
+        <span class="brand-name">Grid &amp; Formula</span>
+      </a>
+
+      <div class="header-controls">
+        <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+          <a href="#portfolio" class="nav-link">Портфолио</a>
+          <a href="#skills" class="nav-link">Навыки</a>
+          <a href="#process" class="nav-link">Процесс</a>
+          <a href="#contacts" class="nav-link">Контакты</a>
+        </nav>
+
+        <button
+          class="theme-toggle"
+          id="theme-toggle"
+          type="button"
+          aria-label="Переключить на светлую бумажную тему"
+          aria-pressed="true"
+          title="Включить светлую тему"
+        >
+          <svg class="theme-icon theme-icon--moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="theme-icon theme-icon--sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+
+        <button
+          class="nav-toggle"
+          id="nav-toggle"
+          type="button"
+          aria-label="Открыть меню"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          <span class="nav-toggle-line"></span>
+          <span class="nav-toggle-line"></span>
+          <span class="nav-toggle-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <p class="hero-eyebrow">Издательская подготовка · ГОСТ · PDF/A</p>
+          <h1 class="hero-title">Верстка научной, учебной и технической литературы</h1>
+          <p class="hero-subtitle">Книги, периодические журналы, обложки, векторизация и очистка сложных схем.</p>
+          <div class="hero-actions">
+            <a href="#portfolio" class="btn btn-primary">Смотреть работы</a>
+            <a href="#contacts" class="btn btn-secondary">Связаться</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="spread-figure">
+            <div class="spread-frame">
+              <svg class="spread-svg" viewBox="0 0 580 416" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Макет научного разворота с модульной сеткой, формулами, таблицей, графиком и химической схемой">
+                <defs>
+                  <filter id="spread-shadow" x="-6%" y="-6%" width="112%" height="116%">
+                    <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#07101E" flood-opacity="0.24"/>
+                  </filter>
+                  <linearGradient id="spine-shade" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0%" stop-color="#1A1814" stop-opacity="0"/>
+                    <stop offset="38%" stop-color="#1A1814" stop-opacity="0.035"/>
+                    <stop offset="48%" stop-color="#1A1814" stop-opacity="0.09"/>
+                    <stop offset="50%" stop-color="#1A1814" stop-opacity="0.15"/>
+                    <stop offset="52%" stop-color="#1A1814" stop-opacity="0.08"/>
+                    <stop offset="62%" stop-color="#1A1814" stop-opacity="0.025"/>
+                    <stop offset="100%" stop-color="#1A1814" stop-opacity="0"/>
+                  </linearGradient>
+                </defs>
+
+                <!-- Шкала и маркировка цветопробы -->
+                <g aria-hidden="true">
+                  <rect class="spread-swatch-1" x="44" y="10" width="7" height="7"/>
+                  <rect x="53" y="10" width="7" height="7" fill="#4A5568"/>
+                  <rect x="62" y="10" width="7" height="7" fill="#8C877C"/>
+                  <rect x="71" y="10" width="7" height="7" fill="#C9C3B5"/>
+                  <text class="spread-label" x="86" y="16.5" font-family="Inter, Arial, sans-serif" font-size="7" font-weight="500" letter-spacing="0.4">70×100/16 · PDF/A-1b · CMYK + K</text>
+                  <text class="spread-label" x="536" y="16.5" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="7" font-weight="500" letter-spacing="0.4">ПОЛОСА 28×45 ЦИЦЕРО</text>
+                </g>
+
+                <!-- Обрезные кресты (crop marks) -->
+                <g class="spread-mark" stroke-width="0.75">
+                  <line x1="16" y1="28" x2="26" y2="28"/>
+                  <line x1="32" y1="12" x2="32" y2="22"/>
+                  <line x1="554" y1="28" x2="564" y2="28"/>
+                  <line x1="548" y1="12" x2="548" y2="22"/>
+                  <line x1="16" y1="384" x2="26" y2="384"/>
+                  <line x1="32" y1="390" x2="32" y2="400"/>
+                  <line x1="554" y1="384" x2="564" y2="384"/>
+                  <line x1="548" y1="390" x2="548" y2="400"/>
+                  <line x1="290" y1="12" x2="290" y2="22"/>
+                  <line x1="290" y1="390" x2="290" y2="400"/>
+                </g>
+
+                <!-- Приводочная мишень -->
+                <g class="spread-mark" stroke-width="0.65" transform="translate(524 396)">
+                  <circle cx="0" cy="0" r="3.6" fill="none"/>
+                  <line x1="-6" y1="0" x2="6" y2="0"/>
+                  <line x1="0" y1="-6" x2="0" y2="6"/>
+                </g>
+                <text class="spread-label" x="44" y="399" font-family="Inter, Arial, sans-serif" font-size="6.8" letter-spacing="0.4">ИЗДАНИЕ · СБОРКА №04</text>
+
+                <!-- Открытый разворот -->
+                <g filter="url(#spread-shadow)">
+                  <rect class="spread-paper" x="32" y="28" width="516" height="356"/>
+                </g>
+                <rect class="spread-paper spread-paper-outline" x="32" y="28" width="516" height="356" stroke-width="0.75"/>
+
+                <!-- Направляющие модульной сетки -->
+                <g stroke="#1E3A5F" stroke-opacity="0.14" stroke-width="0.6" stroke-dasharray="2 2.5">
+                  <rect x="62" y="68" width="206" height="284" fill="none"/>
+                  <rect x="312" y="68" width="206" height="284" fill="none"/>
+                  <line x1="165" y1="68" x2="165" y2="352" stroke-opacity="0.09"/>
+                  <line x1="415" y1="68" x2="415" y2="352" stroke-opacity="0.09"/>
+                </g>
+
+                <!-- ================= ЛЕВАЯ ПОЛОСА (114) ================= -->
+                <g>
+                  <text x="62" y="51" font-family="Inter, Arial, sans-serif" font-size="7.2" font-weight="600" fill="#1E3A5F">114</text>
+                  <text x="268" y="51" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="6.4" font-weight="500" letter-spacing="0.6" fill="#706B61">ГЛАВА 4. ТЕРМОДИНАМИКА</text>
+                  <line x1="62" y1="57" x2="268" y2="57" stroke="#D8D2C6" stroke-width="0.7"/>
+
+                  <!-- Заголовок раздела -->
+                  <text x="62" y="88" font-family="PT Serif, Georgia, serif" font-size="13" font-weight="700" fill="#1A1A1A">4.2. Энергия Гиббса</text>
+                  <rect x="62" y="96" width="32" height="1.8" fill="#1E3A5F"/>
+
+                  <!-- Абзац 1 -->
+                  <g fill="#C6C0B4">
+                    <rect x="74" y="109" width="194" height="3.2" rx="0.5"/>
+                    <rect x="62" y="118" width="206" height="3.2" rx="0.5"/>
+                    <rect x="62" y="127" width="206" height="3.2" rx="0.5"/>
+                    <rect x="62" y="136" width="206" height="3.2" rx="0.5"/>
+                    <rect x="62" y="145" width="144" height="3.2" rx="0.5"/>
+                  </g>
+
+                  <!-- Выделенная формула -->
+                  <rect x="62" y="162" width="206" height="38" fill="#ECF1F6"/>
+                  <rect x="62" y="162" width="2.6" height="38" fill="#1E3A5F"/>
+                  <text x="155" y="185.5" text-anchor="middle" font-family="PT Serif, Georgia, serif" font-size="13.5" font-style="italic" fill="#1A1A1A">ΔG° = −RT ln K</text>
+                  <text x="259" y="184" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="7.5" font-weight="600" fill="#1E3A5F">(4.12)</text>
+
+                  <!-- Абзац 2 -->
+                  <g fill="#C6C0B4">
+                    <rect x="74" y="214" width="194" height="3.2" rx="0.5"/>
+                    <rect x="62" y="223" width="206" height="3.2" rx="0.5"/>
+                    <rect x="62" y="232" width="170" height="3.2" rx="0.5"/>
+                  </g>
+
+                  <!-- Таблица по стандартам академической верстки -->
+                  <text x="62" y="256" font-family="PT Serif, Georgia, serif" font-size="7.3" font-style="italic" fill="#555555">Таблица 4.1. Константы равновесия</text>
+                  <line x1="62" y1="263" x2="268" y2="263" stroke="#1A1A1A" stroke-width="1.2"/>
+                  <g font-family="Inter, Arial, sans-serif" font-size="6.8" font-weight="600" fill="#1A1A1A">
+                    <text x="66" y="274">T, K</text>
+                    <text x="135" y="274" text-anchor="middle">ΔH°, кДж</text>
+                    <text x="200" y="274" text-anchor="middle">ΔG°, кДж</text>
+                    <text x="264" y="274" text-anchor="end">ln K</text>
+                  </g>
+                  <line x1="62" y1="279" x2="268" y2="279" stroke="#555555" stroke-width="0.6"/>
+                  <g font-family="Inter, Arial, sans-serif" font-size="6.8" fill="#4B4842">
+                    <text x="66" y="291">298</text>
+                    <text x="135" y="291" text-anchor="middle">−92,4</text>
+                    <text x="200" y="291" text-anchor="middle">−33,1</text>
+                    <text x="264" y="291" text-anchor="end">13,36</text>
+
+                    <line x1="62" y1="296.5" x2="268" y2="296.5" stroke="#ECE8DF" stroke-width="0.6"/>
+                    <text x="66" y="305">373</text>
+                    <text x="135" y="305" text-anchor="middle">−95,1</text>
+                    <text x="200" y="305" text-anchor="middle">−18,2</text>
+                    <text x="264" y="305" text-anchor="end">5,87</text>
+
+                    <line x1="62" y1="310.5" x2="268" y2="310.5" stroke="#ECE8DF" stroke-width="0.6"/>
+                    <text x="66" y="319">450</text>
+                    <text x="135" y="319" text-anchor="middle">−98,6</text>
+                    <text x="200" y="319" text-anchor="middle">−2,7</text>
+                    <text x="264" y="319" text-anchor="end">0,72</text>
+                  </g>
+                  <line x1="62" y1="324.5" x2="268" y2="324.5" stroke="#1A1A1A" stroke-width="1.2"/>
+
+                  <!-- Сноска -->
+                  <line x1="62" y1="336" x2="122" y2="336" stroke="#8C877C" stroke-width="0.6"/>
+                  <text x="62" y="344" font-family="Inter, Arial, sans-serif" font-size="5.5" font-weight="600" fill="#555555">1</text>
+                  <rect x="68" y="341" width="174" height="2.4" rx="0.5" fill="#D1CCC1"/>
+                  <rect x="62" y="347" width="118" height="2.4" rx="0.5" fill="#D1CCC1"/>
+                </g>
+
+                <!-- ================= ПРАВАЯ ПОЛОСА (115) ================= -->
+                <g>
+                  <text x="312" y="51" font-family="Inter, Arial, sans-serif" font-size="6.4" font-weight="500" letter-spacing="0.6" fill="#706B61">4.2. ЭНЕРГИЯ ГИББСА</text>
+                  <text x="518" y="51" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="7.2" font-weight="600" fill="#1E3A5F">115</text>
+                  <line x1="312" y1="57" x2="518" y2="57" stroke="#D8D2C6" stroke-width="0.7"/>
+
+                  <!-- Научный график -->
+                  <rect x="312" y="74" width="206" height="114" fill="#F2F0EA" stroke="#DCD7CB" stroke-width="0.75"/>
+                  <g stroke="#E2DDD2" stroke-width="0.6">
+                    <line x1="338" y1="108" x2="500" y2="108"/>
+                    <line x1="338" y1="130" x2="500" y2="130"/>
+                    <line x1="338" y1="152" x2="500" y2="152"/>
+                    <line x1="376" y1="90" x2="376" y2="172"/>
+                    <line x1="414" y1="90" x2="414" y2="172"/>
+                    <line x1="452" y1="90" x2="452" y2="172"/>
+                    <line x1="490" y1="90" x2="490" y2="172"/>
+                  </g>
+                  <g stroke="#1A1A1A" stroke-width="1">
+                    <line x1="338" y1="172" x2="338" y2="87"/>
+                    <line x1="338" y1="172" x2="506" y2="172"/>
+                  </g>
+                  <polygon points="338,83 335.5,89 340.5,89" fill="#1A1A1A"/>
+                  <polygon points="509,172 503,169.5 503,174.5" fill="#1A1A1A"/>
+                  <text x="331" y="92" text-anchor="end" font-family="PT Serif, Georgia, serif" font-size="7.5" font-style="italic" fill="#1A1A1A">ΔG</text>
+                  <text x="506" y="182" text-anchor="end" font-family="PT Serif, Georgia, serif" font-size="7.5" font-style="italic" fill="#1A1A1A">T</text>
+
+                  <path d="M 342 158 L 498 95" stroke="#8C9DB2" stroke-width="1" stroke-dasharray="3 2.5" fill="none"/>
+                  <path d="M 342 103 C 378 106, 400 156, 434 150 S 478 121, 502 119" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round" fill="none"/>
+                  <line x1="406" y1="133" x2="406" y2="172" stroke="#1E3A5F" stroke-width="0.7" stroke-dasharray="2 2"/>
+                  <circle cx="406" cy="133" r="3" fill="#FFFFFF" stroke="#1E3A5F" stroke-width="1.5"/>
+                  <text x="413" y="129" font-family="Inter, Arial, sans-serif" font-size="6.4" font-weight="600" fill="#1E3A5F">K = 1</text>
+                  <text x="406" y="181" text-anchor="middle" font-family="PT Serif, Georgia, serif" font-size="6.6" font-style="italic" fill="#1E3A5F">T₀</text>
+
+                  <text x="312" y="201" font-family="PT Serif, Georgia, serif" font-size="7.2" font-style="italic" fill="#555555">Рис. 4.3. Зависимость энергии от температуры</text>
+
+                  <g fill="#C6C0B4">
+                    <rect x="324" y="214" width="194" height="3.2" rx="0.5"/>
+                    <rect x="312" y="223" width="206" height="3.2" rx="0.5"/>
+                    <rect x="312" y="232" width="182" height="3.2" rx="0.5"/>
+                  </g>
+
+                  <!-- Мини-схема (векторное кольцо) -->
+                  <g>
+                    <rect x="312" y="248" width="98" height="80" fill="#F2F0EA" stroke="#E2DDD2" stroke-width="0.6"/>
+                    <g fill="none" stroke="#1E3A5F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                      <polygon points="360,268 377,278 377,298 360,308 343,298 343,278"/>
+                      <line x1="360" y1="273" x2="347.5" y2="280.5" stroke-width="1.1"/>
+                      <line x1="372.5" y1="280.5" x2="372.5" y2="295.5" stroke-width="1.1"/>
+                      <line x1="347.5" y1="295.5" x2="360" y2="303" stroke-width="1.1"/>
+                      <line x1="360" y1="268" x2="360" y2="260"/>
+                      <line x1="377" y1="298" x2="386" y2="303.5"/>
+                    </g>
+                    <text x="360" y="258" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="6.4" font-weight="600" fill="#1A1A1A">COOH</text>
+                    <text x="388" y="306.5" font-family="Inter, Arial, sans-serif" font-size="6.4" font-weight="600" fill="#1A1A1A">NH₂</text>
+                    <text x="360" y="321.5" text-anchor="middle" font-family="PT Serif, Georgia, serif" font-size="6.4" font-style="italic" fill="#555555">Схема 4.1</text>
+                  </g>
+
+                  <!-- Правая колонка с дифференциальной формулой -->
+                  <g>
+                    <rect x="420" y="250" width="98" height="3.2" rx="0.5" fill="#C6C0B4"/>
+                    <rect x="420" y="259" width="98" height="3.2" rx="0.5" fill="#C6C0B4"/>
+                    <rect x="420" y="268" width="98" height="3.2" rx="0.5" fill="#C6C0B4"/>
+                    <rect x="420" y="277" width="68" height="3.2" rx="0.5" fill="#C6C0B4"/>
+
+                    <rect x="420" y="290" width="98" height="30" fill="#ECF1F6"/>
+                    <rect x="420" y="290" width="2.2" height="30" fill="#1E3A5F"/>
+                    <text x="470" y="308.5" text-anchor="middle" font-family="PT Serif, Georgia, serif" font-size="9.5" font-style="italic" fill="#1A1A1A">(∂G/∂T)ₚ = −S</text>
+                  </g>
+
+                  <rect x="312" y="339" width="206" height="3.2" rx="0.5" fill="#C6C0B4"/>
+                  <rect x="312" y="347" width="136" height="3.2" rx="0.5" fill="#C6C0B4"/>
+                </g>
+
+                <!-- Тень корешка и линия сгиба -->
+                <rect x="268" y="28" width="44" height="356" fill="url(#spine-shade)"/>
+                <line x1="290" y1="28" x2="290" y2="384" stroke="#C6C0B2" stroke-width="0.8"/>
+              </svg>
+            </div>
+            <figcaption class="spread-caption">
+              <span>Пример модульной сетки · разворот 114–115</span>
+              <span class="spread-caption-spec">ГОСТ · вектор</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <dl class="hero-meta" aria-label="Ключевые направления">
+          <div class="hero-meta-item">
+            <dt>Специализация</dt>
+            <dd>Химия, физика, математика, инженерия</dd>
+          </div>
+          <div class="hero-meta-item">
+            <dt>Форматы сдачи</dt>
+            <dd>PDF/A, PDF/X-4, исходники InDesign</dd>
+          </div>
+          <div class="hero-meta-item">
+            <dt>Подход</dt>
+            <dd>Модульные сетки, GREP и скрипты</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section" id="portfolio">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Избранные проекты</p>
+            <h2 class="section-title">Портфолио</h2>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Фильтр проектов по категориям">
+            <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">Все</button>
+            <button class="filter-btn" type="button" data-filter="books" aria-pressed="false">Книги</button>
+            <button class="filter-btn" type="button" data-filter="journals" aria-pressed="false">Журналы</button>
+            <button class="filter-btn" type="button" data-filter="covers" aria-pressed="false">Обложки</button>
+            <button class="filter-btn" type="button" data-filter="diagrams" aria-pressed="false">Схемы и графика</button>
+          </div>
+        </div>
+
+        <div class="projects-status" id="projects-status" hidden></div>
+        <div class="projects-grid" id="projects-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section section-bordered" id="skills">
+      <div class="container">
+        <div class="section-head section-head--stacked">
+          <p class="section-kicker">Инструментарий</p>
+          <h2 class="section-title">Навыки и стек</h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <span class="skill-index">01</span>
+            <h3 class="skill-title">Верстка и графика</h3>
+            <p class="skill-desc">Полный цикл макетирования печатных и электронных изданий, подготовка иллюстраций и формул.</p>
+            <ul class="skill-list">
+              <li>Adobe InDesign</li>
+              <li>Adobe Illustrator</li>
+              <li>Adobe Photoshop</li>
+              <li>CorelDRAW</li>
+              <li>MathType</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <span class="skill-index">02</span>
+            <h3 class="skill-title">Стандарты</h3>
+            <p class="skill-desc">Строгое соблюдение академической типографики, редакционных требований и нормативов печати.</p>
+            <ul class="skill-list">
+              <li>Сложные математические и химические формулы</li>
+              <li>Многоуровневые таблицы и сноски</li>
+              <li>Библиографические списки по ГОСТ</li>
+              <li>Архивный и печатный вывод PDF/A, PDF/X</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <span class="skill-index">03</span>
+            <h3 class="skill-title">Автоматизация</h3>
+            <p class="skill-desc">Ускорение потоковой верстки, унификация знаков и исключение рутинных ошибок на больших объемах.</p>
+            <ul class="skill-list">
+              <li>GREP-выражения и вложенные стили</li>
+              <li>ExtendScript (Adobe InDesign / Illustrator)</li>
+              <li>VBA-макросы для подготовки рукописей</li>
+              <li>Python для парсинга и проверки данных</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-bordered" id="process">
+      <div class="container">
+        <div class="section-head section-head--stacked">
+          <p class="section-kicker">Порядок работы</p>
+          <h2 class="section-title">Как строится работа</h2>
+        </div>
+
+        <ol class="process-grid">
+          <li class="process-step">
+            <span class="process-number">01</span>
+            <h3 class="process-title">Анализ исходников</h3>
+            <p class="process-text">Изучаю рукопись, количество формул, таблиц и схем, сверяю технические требования издательства и ГОСТ. Фиксирую сроки и объем.</p>
+          </li>
+          <li class="process-step">
+            <span class="process-number">02</span>
+            <h3 class="process-title">Пилотный разворот</h3>
+            <p class="process-text">Проектирую модульную сетку, шрифтовую пару, стиль формул, таблиц и подписей. Согласую эталонный макет на 2–4 полосах.</p>
+          </li>
+          <li class="process-step">
+            <span class="process-number">03</span>
+            <h3 class="process-title">Верстка и правки</h3>
+            <p class="process-text">Собираю издание, очищаю и векторизую схемы, выверяю сноски и ссылки. Провожу раунды корректурных и авторских правок.</p>
+          </li>
+          <li class="process-step">
+            <span class="process-number">04</span>
+            <h3 class="process-title">Передача готовых файлов</h3>
+            <p class="process-text">Выполняю предпечатную проверку (Preflight), отдаю проверенные PDF/A или PDF/X, а при необходимости — собранный пакет исходников.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section-bordered" id="contacts">
+      <div class="container contacts-grid">
+        <div class="about-block">
+          <p class="section-kicker">О подходе</p>
+          <h2 class="section-title">Обо мне</h2>
+          <p class="about-text">
+            Подхожу к академическому тексту как к точной информационной системе: иерархия заголовков,
+            единообразие формул, ритм строк и чистота графики напрямую влияют на то, насколько быстро
+            читатель усваивает материал. Сочетаю классические правила издательской типографики с
+            автоматизацией рутины, чтобы сохранять безупречную точность даже в многосотстраничных изданиях.
+          </p>
+        </div>
+
+        <div class="contacts-block">
+          <p class="section-kicker">Обсудить проект</p>
+          <h2 class="section-title">Контакты</h2>
+          <p class="contacts-text">
+            Пришлите фрагмент рукописи и описание задачи — оценю объем, подготовлю сроки и предложу
+            вариант тестового разворота.
+          </p>
+          <div class="contact-links">
+            <a href="https://t.me/username" class="contact-btn contact-btn--primary" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 2L11 13"/>
+                <path d="M22 2L15 22L11 13L2 9L22 2Z"/>
+              </svg>
+              <span>Telegram</span>
+            </a>
+            <a href="mailto:hello@gridformula.example" class="contact-btn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"/>
+                <path d="M22 7L12 13L2 7"/>
+              </svg>
+              <span>Email</span>
+            </a>
+            <a href="https://github.com/username" class="contact-btn" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+              </svg>
+              <span>GitHub</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; <span id="current-year">2026</span> Grid &amp; Formula</span>
+      <span class="footer-note">Научная, учебная и техническая верстка</span>
+    </div>
+  </footer>
+
+  <!-- Модальное окно просмотра проектов -->
+  <div class="modal-backdrop" id="project-modal" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title" tabindex="-1">
+      <header class="modal-header">
+        <div class="modal-heading">
+          <span class="tag" id="modal-category"></span>
+          <h3 class="modal-title" id="modal-title"></h3>
+        </div>
+        <button class="modal-close" id="modal-close" type="button" aria-label="Закрыть окно">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </header>
+
+      <div class="modal-body" id="modal-body"></div>
+
+      <footer class="modal-footer">
+        <p class="modal-description" id="modal-description"></p>
+        <div class="modal-meta" id="modal-meta" hidden></div>
+      </footer>
+    </div>
+  </div>
+
+  <!-- PDF.js через CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
